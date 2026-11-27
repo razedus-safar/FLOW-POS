@@ -1,8 +1,13 @@
-const CACHE_NAME = 'flowpos-cache-v1';
+const CACHE_NAME = 'flowpos-cache-v2';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
   '/favicon.svg',
+  '/favicon-64.png',
+  '/apple-touch-icon.png',
+  '/icon-192.png',
+  '/icon-512.png',
+  '/flowpos-logo.png',
   '/manifest.webmanifest'
 ];
 

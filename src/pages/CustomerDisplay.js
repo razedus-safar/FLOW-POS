@@ -106,8 +106,8 @@ export class CustomerDisplayPage {
         <!-- Header -->
         <header class="w-full flex items-center justify-between pb-4 border-b border-[var(--line)] flex-shrink-0">
           <div class="flex items-center space-x-3.5">
-            <div class="w-12 h-12 rounded-[16px] bg-gradient-to-tr from-[#0066CC] to-[#7E22CE] text-white flex items-center justify-center font-bold text-2xl shadow-md overflow-hidden border border-[var(--line)]">
-              ${storeLogo ? `<img src="${storeLogo}" alt="${storeName}" class="w-full h-full object-cover" />` : storeName.substring(0, 1).toUpperCase()}
+            <div class="w-12 h-12 rounded-[16px] bg-white dark:bg-white/95 text-[#0B63F6] flex items-center justify-center font-bold text-2xl shadow-md overflow-hidden border border-[var(--line)]">
+              <img src="${storeLogo || '/favicon.svg'}" alt="${storeName}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="hidden">${storeName.substring(0, 1).toUpperCase()}</span>
             </div>
             <div>
               <h1 class="font-heading font-black text-xl sm:text-2xl text-[var(--text)] tracking-tight">${storeName}</h1>

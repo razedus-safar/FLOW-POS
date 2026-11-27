@@ -124,8 +124,8 @@ export class Sidebar {
         <!-- 1. Top Fixed Brand Header -->
         <div class="brand flex items-center justify-between pb-2.5 border-b border-[var(--line)] flex-shrink-0">
           <a href="#/pos" class="flex items-center gap-2.5 group min-w-0">
-            <div class="logo w-8.5 h-8.5 rounded-[10px] bg-gradient-to-tr from-[#0066CC] to-[#7E22CE] text-white font-bold text-base flex items-center justify-center shadow-xs flex-shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
-              ${storeLogo ? `<img src="${storeLogo}" alt="${storeName}" class="w-full h-full object-cover rounded-[10px]" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="hidden">${storeName.substring(0, 1).toUpperCase()}</span>` : storeName.substring(0, 1).toUpperCase()}
+            <div class="logo w-8.5 h-8.5 rounded-[10px] bg-white dark:bg-white/95 text-[#0B63F6] font-bold text-base flex items-center justify-center shadow-xs flex-shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
+              <img src="${storeLogo || '/favicon.svg'}" alt="${storeName}" class="w-full h-full object-cover rounded-[10px]" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="hidden">${storeName.substring(0, 1).toUpperCase()}</span>
             </div>
             <div class="brand-text min-w-0">
               <span class="font-bold font-heading text-sm tracking-tight text-[var(--text)] block leading-tight truncate">${storeName}</span>

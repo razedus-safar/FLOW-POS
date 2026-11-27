@@ -1,7 +1,7 @@
 # ⚡ FlowPOS — Next-Gen Offline-First Retail POS & ERP
 
 <p align="center">
-  <img src="./public/favicon.svg" alt="FlowPOS Logo" width="80" height="80" />
+  <img src="./public/flowpos-logo.png" alt="FlowPOS — Retail OS" width="320" />
 </p>
 
 <p align="center">

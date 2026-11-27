@@ -216,8 +216,8 @@ export class LoginPage {
             <!-- Mobile Brand Header (Visible ONLY on Mobile Phones) -->
             <div class="login-mobile-only pb-3 border-b border-[var(--line)]">
               <div class="flex items-center space-x-3">
-                <div class="logo w-10 h-10 rounded-[14px] bg-gradient-to-tr from-[#0066CC] to-[#7E22CE] text-white font-black text-lg flex items-center justify-center shadow-md flex-shrink-0">
-                  <span>${storeName.substring(0, 1).toUpperCase()}</span>
+                <div class="logo w-10 h-10 rounded-[14px] bg-white dark:bg-white/95 text-[#0B63F6] font-black text-lg flex items-center justify-center shadow-md flex-shrink-0 overflow-hidden">
+                  <img src="${store.logo || '/favicon.svg'}" alt="${storeName}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><span class="hidden">${storeName.substring(0, 1).toUpperCase()}</span>
                 </div>
                 <div class="min-w-0">
                   <h1 class="font-heading font-black text-base tracking-tight text-[var(--text)] truncate">${storeName}</h1>

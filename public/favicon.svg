@@ -1,18 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
   <defs>
-    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1" />
-      <stop offset="50%" stop-color="#8b5cf6" />
-      <stop offset="100%" stop-color="#ec4899" />
+    <linearGradient id="topBarGrad" x1="28" y1="22" x2="75" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B63F6" />
+      <stop offset="55%" stop-color="#0952D6" />
+      <stop offset="100%" stop-color="#0E6DF8" />
     </linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="6" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
-    </filter>
+    <linearGradient id="topFoldGrad" x1="43" y1="30" x2="68" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05389E" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0D6EFD" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="28" y1="40" x2="43" y2="79" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B63F6" />
+      <stop offset="100%" stop-color="#0856E0" />
+    </linearGradient>
+    <linearGradient id="midBarGrad" x1="46" y1="44" x2="68" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38CFFF" />
+      <stop offset="100%" stop-color="#22B8F8" />
+    </linearGradient>
   </defs>
-  <rect width="100" height="100" rx="26" fill="#0f172a" />
-  <rect x="2" y="2" width="96" height="96" rx="24" stroke="url(#flowGrad)" stroke-width="2" stroke-opacity="0.4" />
-  <path d="M28 32 C28 26 34 22 40 22 L68 22 C74 22 78 26 78 32 C78 38 74 42 68 42 L42 42 C36 42 32 46 32 52 C32 58 36 62 42 62 L64 62 C70 62 74 66 74 72 C74 78 70 82 64 82 L34 82 C28 82 24 78 24 72" stroke="url(#flowGrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" />
-  <circle cx="70" cy="32" r="5" fill="#38bdf8" />
-  <circle cx="30" cy="72" r="5" fill="#ec4899" />
+
+  <!-- Rounded Square Badge -->
+  <rect x="3" y="3" width="94" height="94" rx="22" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="3.5" />
+
+  <!-- Top Horizontal Bar of F -->
+  <path d="M29 36 V29 C29 24.5 32.5 21 37 21 H72.5 C74.4 21 75.4 23.2 74.1 24.6 L65.2 33.8 C63.8 35.2 61.9 36 59.9 36 H29 Z" fill="url(#topBarGrad)" />
+  <path d="M43 36 L58.5 21 H72.5 C74.4 21 75.4 23.2 74.1 24.6 L65.2 33.8 C63.8 35.2 61.9 36 59.9 36 H43 Z" fill="url(#topFoldGrad)" />
+
+  <!-- Vertical Stem of F -->
+  <path d="M29 39.5 H43.5 V65.5 C43.5 67.3 42.6 69 41.1 70 L32.2 76.2 C30.6 77.3 29 76.1 29 74.2 V39.5 Z" fill="url(#stemGrad)" />
+
+  <!-- Middle Cyan Accent Bar of F -->
+  <path d="M47 44 H66 C67.8 44 68.7 46.1 67.5 47.4 L60.1 55.2 C58.9 56.4 57.3 57 55.6 57 H47 V44 Z" fill="url(#midBarGrad)" />
 </svg>
